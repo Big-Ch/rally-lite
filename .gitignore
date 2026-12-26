@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+.DS_Store
+.rally-cache/
+run/
+runs/
+*.blend*
+*.mp4
+*.wav
+*.zip
+*.tar.gz
+*.log
+
+smoke/

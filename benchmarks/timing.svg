@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-labelledby="title desc">
+  <title id="title">Rally frame times on one H100</title>
+  <desc id="desc">Five matched frames after warm-up averaged 8.843 seconds with a 16-sample cap and motion blur, and 5.818 seconds with a 10-sample cap and no motion blur. The combined change reduced mean frame time by 34.2 percent. The 10-second clip required 0.411 GPU-hours including startup and all six trials.</desc>
+  <rect x="1" y="1" width="998" height="428" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#132637">
+    <path d="M662 32V105 M40 132H960 M40 368H960" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+    <g font-size="39" font-weight="700" letter-spacing="-1">
+      <text x="40" y="66"><tspan fill="#006b5b">34.2%</tspan> less time per frame</text>
+      <text x="700" y="66">0.411 GPU·h</text>
+    </g>
+    <g font-size="22" fill="#475569">
+      <text x="40" y="102">Mean of five matched frames after warm-up</text>
+      <text x="700" y="102">10 s clip · 240 frames</text>
+    </g>
+    <!-- Shared zero baseline at 288. One second spans 64 viewBox units. -->
+    <path d="M288 154V316 M416 154V316 M544 154V316 M672 154V316 M800 154V316 M928 154V316" stroke="#d7e0e8" stroke-width="1.5"/>
+    <path d="M288 154V316" stroke="#8a9baa" stroke-width="2"/>
+    <g font-size="25" font-weight="700">
+      <text x="40" y="186">16 samples max</text>
+      <text x="40" y="274">10 samples max</text>
+    </g>
+    <g font-size="21" fill="#475569">
+      <text x="40" y="214">Motion blur on</text>
+      <text x="40" y="302">Motion blur off</text>
+    </g>
+    <rect id="trial" x="288" y="161" width="565.9712" height="60" fill="#475b73"/>
+    <rect id="final" x="288" y="249" width="372.35968" height="60" fill="#007363"/>
+    <g fill="#fff" font-size="26" font-weight="700" text-anchor="end">
+      <text x="836" y="200">8.843 s</text>
+      <text x="642" y="288">5.818 s</text>
+    </g>
+    <g font-size="20" fill="#475569" text-anchor="middle">
+      <text x="288" y="345">0</text>
+      <text x="416" y="345">2</text>
+      <text x="544" y="345">4</text>
+      <text x="672" y="345">6</text>
+      <text x="800" y="345">8</text>
+      <text x="928" y="345">10 s</text>
+    </g>
+    <g font-size="19">
+      <text x="40" y="405" font-weight="700">1 H100 · 1280 × 720 · 24 fps</text>
+      <text x="960" y="405" text-anchor="end" fill="#475569">GPU time includes startup and all six trial renders.</text>
+    </g>
+  </g>
+</svg>

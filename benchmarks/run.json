@@ -1,0 +1,25 @@
+{
+  "gpu_count": 1,
+  "gpu": "NVIDIA H100 80 GB HBM3",
+  "blender": "4.5.17 LTS",
+  "backend": "CUDA",
+  "threads": 22,
+  "allocated_s": 1481,
+  "container_s": 1440,
+  "output": {
+    "frames": 240,
+    "fps": 24,
+    "width": 1280,
+    "height": 720,
+    "video_s": 10.0,
+    "audio_s": 10.0,
+    "audio_channels": 2,
+    "sample_rate_hz": 48000
+  },
+  "nvidia_reference": {
+    "gpu_hours": 91.33,
+    "duration_s": 40,
+    "width": 3840,
+    "height": 2160
+  }
+}
